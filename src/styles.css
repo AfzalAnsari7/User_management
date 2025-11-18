@@ -1,0 +1,543 @@
+/* ===================================== */
+/*              FONT STYLE             */
+/* ===================================== */
+
+/* Apply to the entire document */
+body {
+  font-family: 'Inter', Arial, sans-serif; /* Professional sans-serif */
+  font-size: 16px; /* Base size for body text */
+  line-height: 1.6; /* Good readability */
+}
+
+/* Optional: headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+/* Optional: small text or captions */
+small, .small-text {
+  font-size: 0.875rem; /* ~14px */
+}
+
+
+/* ===================================== */
+/*              THEME COLORS             */
+/* ===================================== */
+:root {
+  --bg: #f3f4f6;
+  --text: #111827;
+  --card-bg: #ffffff;
+  --card-shadow: rgba(0, 0, 0, 0.07);
+  --border: #d1d5db;
+
+  --primary: #4f46e5;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --dark: #111827;
+  --gray: #8b929f;
+}
+
+/* ---- DARK MODE ---- */
+.dark {
+  --bg: #0f0f12;
+  --text: #f3f4f6;
+  --card-bg: #1a1c20;
+  --card-shadow: rgba(0, 0, 0, 0.5);
+  --border: #2f3135;
+
+  --primary: #6366f1;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --dark: #e5e7eb;
+  --gray: #9ca3af;
+}
+
+/* ---- Menu Icon---- */
+.menu-icon {
+  font-size: 28px;
+  cursor: pointer;
+  padding: 6px;
+  transition: 0.3s ease;
+}
+
+.menu-icon:hover {
+  transform: scale(1.3);
+  color: #00c853; /* green */
+  text-shadow: 0 0 10px rgba(0, 255, 0, 0.7);
+}
+
+/* ===================================== */
+/*                GLOBAL                 */
+/* ===================================== */
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===================================== */
+/*                NAVBAR                 */
+/* ===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 37rem;
+    padding: 0.3rem;
+}
+
+/* Navbar Left */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Navbar Right */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Navbar Buttons */
+.navbar-right .menu-icon {
+  transition: 0.3s;
+}
+
+.navbar-right .menu-icon:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.navbar-right .theme-btn {
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+
+
+/* ===================================== */
+/*               CONTAINER               */
+/* ===================================== */
+.container {
+  width: min(95%, 900px);
+  margin: 30px auto;
+}
+
+/* ===================================== */
+/*                 FORM                  */
+/* ===================================== */
+.form {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--card-shadow);
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.form:hover {
+  box-shadow: 0 6px 18px var(--card-shadow);
+}
+
+.form input {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0 0 -18px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+.form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px #6366f12f;
+  outline: none;
+}
+
+/* ===================================== */
+/*        SEARCH BAR + FILTER UI         */
+/* ===================================== */
+.search-box {
+  background: var(--card-bg);
+  padding: 18px;
+  border-radius: 14px;
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px var(--card-shadow);
+  border: 1px solid var(--border);
+}
+
+.search-box input,
+.search-box select {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text);
+  flex: 1;
+  font-size: 15px;
+}
+
+.search-box select {
+  flex: 0.35;
+}
+
+.search-box input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px #6366f12f;
+  outline: none;
+}
+
+/* ===================================== */
+/*                BUTTONS                */
+/* ===================================== */
+.btn {
+  padding: 10px 18px;
+  margin: 6px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.submit { background: var(--primary); color: white; }
+.edit    { background: var(--warning); color: white; }
+.delete  { background: var(--danger); color: white; }
+
+.view {
+  background: #588aef;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.cancel { background: var(--gray); color: white; }
+
+/* ===================================== */
+/*               USER LIST               */
+/* ===================================== */
+.user-list {
+  display: grid;
+  gap: 20px;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--primary);
+  padding: 14px 18px;
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  gap: 12px;
+  animation: slideIn 0.3s ease;
+  z-index: 2000;
+}
+
+.toast-btn {
+  background: white;
+  color: var(--primary);
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.2s ease;
+  z-index: 1500;
+}
+
+.modal {
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  animation: popIn 0.25s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(120%); }
+  to { transform: translateX(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ===================================== */
+/*               USER CARD               */
+/* ===================================== */
+.stylish-card {
+  padding: 22px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  box-shadow: 0 6px 16px var(--card-shadow);
+  transition: 0.25s ease;
+}
+
+.stylish-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 10px 28px var(--card-shadow);
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 10px var(--card-shadow);
+  transition: 0.3s;
+}
+
+.stylish-card:hover .avatar {
+  transform: scale(1.08);
+}
+
+.details h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.details p {
+  margin: 2px 0;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ===================================== */
+/*                SPINNER                */
+/* ===================================== */
+.spinner {
+  margin: 80px auto;
+  border: 4px solid var(--border);
+  border-top: 4px solid var(--primary);
+  width: 45px;
+  height: 45px;
+  animation: spin 0.8s linear infinite;
+  border-radius: 50%;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ===================================== */
+/*              DETAIL PAGE              */
+/* ===================================== */
+.detail-wrapper {
+  width: min(95%, 700px);
+  margin: 40px auto;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.detail-card {
+  background: var(--card-bg);
+  padding: 40px 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px var(--card-shadow);
+  border: 1px solid var(--border);
+  text-align: center;
+  animation: popin 0.35s ease;
+}
+
+.detail-avatar {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 15px;
+  background: var(--primary);
+  color: white;
+  border-radius: 50%;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail-card h2 {
+  margin: 10px 0 20px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.detail-data {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-row {
+  background: var(--card-bg);
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+}
+
+.detail-row span { color: var(--gray); }
+.detail-row b { color: var(--text); }
+
+/* Animation */
+@keyframes popin {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ===================================== */
+/*              Deleted User List               */
+/* ===================================== */
+
+.page-title {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.empty-text {
+  opacity: 0.7;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+.deleted-avatar {
+  background: #ff4d4d;
+}
+
+.clear-bin-box {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.btn.restore {
+  background: #4caf50;
+  color: white;
+}
+
+.btn.danger {
+  background: #d9534f;
+  color: white;
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===================================== */
+/*              RESPONSIVE               */
+/* ===================================== */
+@media (max-width: 700px) {
+  .stylish-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .actions .btn {
+    flex: 1;
+    width: 100%;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+}
+
+/* Small screen adjustments */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .navbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
